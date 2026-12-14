@@ -24,6 +24,13 @@ date: 2026-05-08
 		- 48 Ports
 		- 1 GbE
 
+### Accesspoint
+- zyxel-ap-1
+  - Zyxel NWA50AX Pro
+    - OpenWRT
+    - Wi-Fi 6
+    - 2.5 GbE
+
 ### NAS
 - m73-server-1
 	- Lenovo Thinkcentre M73 Tiny
