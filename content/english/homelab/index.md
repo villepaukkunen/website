@@ -27,7 +27,7 @@ date: 2026-05-08
 ### Access Point
 - zyxel-ap-1
   - Zyxel NWA50AX Pro
-    - OpenWRT
+    - OpenWrt
     - Wi-Fi 6
     - 2.5 GbE
 
